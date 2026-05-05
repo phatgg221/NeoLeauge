@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.apiRouter = void 0;
+const express_1 = require("express");
+const devices_routes_1 = require("./devices.routes");
+const events_routes_1 = require("./events.routes");
+const navigation_routes_1 = require("./navigation.routes");
+exports.apiRouter = (0, express_1.Router)();
+exports.apiRouter.use('/devices', devices_routes_1.devicesRouter);
+exports.apiRouter.use('/events', events_routes_1.eventsRouter);
+exports.apiRouter.use('/navigation', navigation_routes_1.navigationRouter);
